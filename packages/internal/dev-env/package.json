@@ -14,7 +14,7 @@
     "@atproto/identity": "^0.4.6",
     "@atproto/pds": "^0.4.94",
     "@did-plc/server": "^0.0.1",
-    "axios": "^1.7.9",
+    "axios": "^1.12.0",
     "get-port": "^7.1.0",
     "uint8arrays": "^5.1.0"
   },
